@@ -16,11 +16,11 @@ export const createOrder = async (req, res) => {
           quantity: 1,
         },
       ],
-      notification_url: "https://e720-190-237-16-208.sa.ngrok.io/webhook",
+      notification_url: "https://unglacially-sweptback-jacquetta.ngrok-free.dev/webhook",
       back_urls: {
-        success: "http://localhost:3000/success",
-        // pending: "https://e720-190-237-16-208.sa.ngrok.io/pending",
-        // failure: "https://e720-190-237-16-208.sa.ngrok.io/failure",
+        success: "https://unglacially-sweptback-jacquetta.ngrok-free.dev/webhook/success",
+        pending: "https://unglacially-sweptback-jacquetta.ngrok-free.dev/webhook/pending",
+        failure: "https://unglacially-sweptback-jacquetta.ngrok-free.dev/webhook/failure",
       },
     });
 
